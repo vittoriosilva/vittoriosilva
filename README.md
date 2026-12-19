@@ -11,7 +11,7 @@ My experience as an auditor and business intelligence intern taught me to questi
 
 ## Selected projects
 - [Landmine risk prediction](https://github.com/vittoriosilva/landmine-risk-prediction): spatial cross-validation on a heavily imbalanced dataset; tuned Logistic Regression reached a mean ROC-AUC of 0.85
-- [Detecting which LLM wrote a response]([INSERISCI_LINK_NLP](https://github.com/vittoriosilva/wildchat-llm-attribution)): TF-IDF, stylistic features and BERT on WildChat-50M, up to 63% accuracy on six classes (chance is 17%)
+- [Detecting which LLM wrote a response](https://github.com/vittoriosilva/wildchat-llm-attribution): TF-IDF, stylistic features and BERT on WildChat-50M, up to 63% accuracy on six classes (chance is 17%)
 
 ## Tools
 Python, SQL, R, Tableau, Excel
